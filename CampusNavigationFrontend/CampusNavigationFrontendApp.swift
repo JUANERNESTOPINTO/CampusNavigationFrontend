@@ -11,7 +11,8 @@ import SwiftUI
 struct CampusNavigationFrontendApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CampusRootView()
         }
     }
 }
+
